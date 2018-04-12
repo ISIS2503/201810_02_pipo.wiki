@@ -6,7 +6,7 @@
 + Gestión de los horarios de acceso: Sebastián Díaz
 ## Tareas pendientes del experimento 1: 
 + Correr el hub en una sola máquina (node-red y mosquitto): Sergio Guzmán
-+ Agregar el componente de "xonas" a toda la arquitectura: Sergio Guzmán
++ Agregar el componente de "zonas" a toda la arquitectura: Sergio Guzmán
 + Persistencia de la entrada normal de una persona a la residencia Todos. Se considera que esta tarea particular se realizará si sobra tiempo, puesto que aun no es una exigencia y porque no es vital para esta entrega. 
 ## Protocolo de comunicación de la entidad virtual con el Arduino:
 En el tópico [id del arduino].recibir se enviarán los mensajes a la entidad física de cambio de claves que pueden ser de alguno de estos formatos: 
