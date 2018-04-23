@@ -12,5 +12,5 @@
 En el tópico [id del arduino].recibir se enviarán los mensajes a la entidad física de cambio de claves que pueden ser de alguno de estos formatos: 
 + NEW_PASSWORD;[Índice del arreglo];[Clave de cuatro digitos]
 + CHANGE_PASSWORD;[Índice del arreglo];[Clave de cuatro digitos]
-+ DELETE_PASSWORD;[Índice del arreglo];[Clave de cuatro digitos]
-+ DELETE_ALL;
++ DELETE_PASSWORD;[Índice del arreglo]
++ DELETE_ALL
